@@ -5,7 +5,7 @@ from keras.layers import (Input, Conv2D, MaxPooling2D, Permute, Reshape, Dense,
 
 
 
-def build_thu_model_1(IMG_SHAPE, MAX_OUTPUT_LENGTH, VOCAB_SIZE):
+def build_cnn_lstm_attention(IMG_SHAPE, MAX_OUTPUT_LENGTH, VOCAB_SIZE):
     units = 256
 
     # Encoder (CNN + LSTM)

@@ -1,0 +1,13 @@
+{
+  "python_and_notebook_syntax": "passed",
+  "model_forward_checks": "six architectures passed on dummy batch (2,28,224,1), output (2,9,13), finite normalized probabilities",
+  "historical_csv_measurements": "all four CSV row counts, Version and metric values checked against source and unchanged",
+  "training": "not rerun",
+  "dependency_installation": "not performed",
+  "excluded_from_standalone_copy": [
+    "raw dataset",
+    "virtual environment",
+    "original Git metadata",
+    "trained checkpoints"
+  ]
+}

@@ -11,3 +11,5 @@ test.py
 *.h5
 *.weights.h5
 *.ckpt
+.ipynb_checkpoints/
+.pytest_cache/

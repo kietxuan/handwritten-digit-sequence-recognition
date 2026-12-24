@@ -56,7 +56,7 @@ def build_model_1(img_shape, vocab_size, max_seq_len):
     # Output layer
     outputs = Dense(vocab_size, activation="softmax")(combined)
 
-    return Model(inputs=[img_input, dec_input], outputs=outputs, name="Dai_CRNN_Seq2Seq")
+    return Model(inputs=[img_input, dec_input], outputs=outputs, name="CRNN_GRU_Seq2Seq")
 
 def build_model_2(img_shape, vocab_size, max_seq_len):
     enc_inputs = Input(shape=img_shape)
