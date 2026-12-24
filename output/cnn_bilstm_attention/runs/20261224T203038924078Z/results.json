@@ -1,0 +1,30 @@
+{
+  "Model": "cnn_bilstm_attention",
+  "Version": "CNN_bidirectional_LSTM",
+  "Train_Size": 42000,
+  "Validation_Size": 9000,
+  "Test_Size": 9000,
+  "Batch_Size": 32,
+  "Label_Source": "labels.csv strings, checked against labels.npy",
+  "tensorflow_version": "2.10.1",
+  "keras_version": "2.10.0",
+  "python_version": "3.10.22",
+  "gpu_names": [
+    "NVIDIA GeForce RTX 4060 Laptop GPU"
+  ],
+  "probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "precision_policy": "mixed_float16",
+  "seed": 42,
+  "Sequence_Accuracy": 0.9873333333333333,
+  "Numeric_Match_Accuracy": 0.9873333333333333,
+  "CER": 0.0021383553421368546,
+  "MAE": 8723.272888888889,
+  "RMSE": 443919.70844974456,
+  "R2": 0.9994695211179376,
+  "NSE": 0.9994695211179376,
+  "End_Token_Rate": 1.0,
+  "Evaluation": "exact_string_and_numeric_v2",
+  "Epochs_Run": 20,
+  "Best_Epoch": 19,
+  "Parameters": 719725
+}

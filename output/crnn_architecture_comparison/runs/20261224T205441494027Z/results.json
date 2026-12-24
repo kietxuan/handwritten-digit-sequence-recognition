@@ -1,0 +1,30 @@
+{
+  "Model": "crnn_architecture_comparison",
+  "Version": "CNN_bidirectional_GRU",
+  "Train_Size": 42000,
+  "Validation_Size": 9000,
+  "Test_Size": 9000,
+  "Batch_Size": 64,
+  "Label_Source": "labels.csv strings, checked against labels.npy",
+  "tensorflow_version": "2.10.1",
+  "keras_version": "2.10.0",
+  "python_version": "3.10.22",
+  "gpu_names": [
+    "NVIDIA GeForce RTX 4060 Laptop GPU"
+  ],
+  "probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "precision_policy": "mixed_float16",
+  "seed": 42,
+  "Sequence_Accuracy": 0.9861111111111112,
+  "Numeric_Match_Accuracy": 0.9861111111111112,
+  "CER": 0.002382202881152461,
+  "MAE": 14776.047777777778,
+  "RMSE": 769073.7237211457,
+  "R2": 0.9984078088947923,
+  "NSE": 0.9984078088947923,
+  "End_Token_Rate": 1.0,
+  "Evaluation": "exact_string_and_numeric_v2",
+  "Epochs_Run": 20,
+  "Best_Epoch": 17,
+  "Parameters": 320685
+}

@@ -1,0 +1,17 @@
+{
+  "tensorflow_version": "2.10.1",
+  "keras_version": "2.10.0",
+  "python_version": "3.10.22",
+  "gpu_names": [
+    "NVIDIA GeForce RTX 4060 Laptop GPU"
+  ],
+  "probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "precision_policy": "mixed_float16",
+  "seed": 42,
+  "epochs_requested": 20,
+  "batch_size": 64,
+  "label_source": "labels.csv strings, checked against labels.npy",
+  "experiment": "cnn_bigru_attention",
+  "version": "cnn_bidirectional_attention_gru",
+  "started_at_utc": "20261224T202011225961Z"
+}

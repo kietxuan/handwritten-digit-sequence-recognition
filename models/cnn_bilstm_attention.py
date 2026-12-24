@@ -39,5 +39,5 @@ def build_cnn_bilstm_attention(img_shape, max_output_length, vocab_size):
     context = AdditiveAttention()([dec_out, enc_out])
     merged = Concatenate()([dec_out, context])
     z = Dense(units, activation='relu')(merged)
-    outputs = Dense(VOCAB_SIZE, activation='softmax')(z)
+    outputs = Dense(VOCAB_SIZE, activation='softmax', dtype='float32')(z)
     return Model(inputs=[img_input, dec_input], outputs=outputs)

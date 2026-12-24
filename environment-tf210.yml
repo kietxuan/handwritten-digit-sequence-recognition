@@ -1,0 +1,11 @@
+name: prj3-tf210
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - cudatoolkit=11.2
+  - cudnn=8.1.0
+  - pip
+  - pip:
+      - -r requirements-tf210.txt

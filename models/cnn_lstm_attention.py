@@ -36,7 +36,7 @@ def build_cnn_lstm_attention(IMG_SHAPE, MAX_OUTPUT_LENGTH, VOCAB_SIZE):
     context = AdditiveAttention()([dec_out, enc_out])
     merged = Concatenate()([dec_out, context])
     z = Dense(256, activation='relu')(merged)
-    outputs = Dense(VOCAB_SIZE, activation='softmax')(z)
+    outputs = Dense(VOCAB_SIZE, activation='softmax', dtype='float32')(z)
 
     model = Model(inputs=[img_input, dec_input], outputs=outputs)
     return model

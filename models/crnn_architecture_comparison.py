@@ -54,7 +54,7 @@ def build_model_1(img_shape, vocab_size, max_seq_len):
     combined = Concatenate()([dec_out, context])
 
     # Output layer
-    outputs = Dense(vocab_size, activation="softmax")(combined)
+    outputs = Dense(vocab_size, activation="softmax", dtype="float32")(combined)
 
     return Model(inputs=[img_input, dec_input], outputs=outputs, name="CRNN_GRU_Seq2Seq")
 
@@ -97,7 +97,7 @@ def build_model_2(img_shape, vocab_size, max_seq_len):
     combined = Concatenate()([context, dec_out])
 
     # Output layer
-    output = Dense(vocab_size, activation='softmax')(combined)
+    output = Dense(vocab_size, activation='softmax', dtype='float32')(combined)
 
     return Model(inputs=[enc_inputs, dec_input], outputs=output)
 
@@ -129,7 +129,7 @@ def build_model_3(img_shape, vocab_size, max_seq_len):
     combined = Concatenate()([context, dec_out])
 
     # Output layer
-    output = Dense(vocab_size, activation='softmax')(combined)
+    output = Dense(vocab_size, activation='softmax', dtype='float32')(combined)
 
     return Model(inputs=[enc_inputs, dec_input], outputs=output)
 

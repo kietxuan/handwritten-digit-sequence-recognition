@@ -1,0 +1,15 @@
+# Native Windows GPU environment. Use Python 3.10 with CUDA 11.2 and cuDNN 8.1.
+tensorflow==2.10.1
+setuptools==68.2.2
+keras==2.10.0
+numpy==1.23.5
+protobuf==3.19.6
+wrapt==1.14.1
+h5py==3.7.0
+pandas==1.5.3
+scipy==1.10.1
+scikit-learn==1.2.2
+matplotlib==3.7.5
+pillow==10.4.0
+ipykernel==6.29.5
+jupyterlab==4.2.5

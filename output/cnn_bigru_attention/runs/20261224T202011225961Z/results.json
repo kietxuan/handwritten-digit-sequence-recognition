@@ -1,0 +1,30 @@
+{
+  "Model": "cnn_bigru_attention",
+  "Version": "cnn_bidirectional_attention_gru",
+  "Train_Size": 42000,
+  "Validation_Size": 9000,
+  "Test_Size": 9000,
+  "Batch_Size": 64,
+  "Label_Source": "labels.csv strings, checked against labels.npy",
+  "tensorflow_version": "2.10.1",
+  "keras_version": "2.10.0",
+  "python_version": "3.10.22",
+  "gpu_names": [
+    "NVIDIA GeForce RTX 4060 Laptop GPU"
+  ],
+  "probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "precision_policy": "mixed_float16",
+  "seed": 42,
+  "Sequence_Accuracy": 0.9902222222222222,
+  "Numeric_Match_Accuracy": 0.9902222222222222,
+  "CER": 0.0016506602641056423,
+  "MAE": 16520.464666666667,
+  "RMSE": 754157.6574248723,
+  "R2": 0.9984689705781205,
+  "NSE": 0.9984689705781205,
+  "End_Token_Rate": 1.0,
+  "Evaluation": "exact_string_and_numeric_v2",
+  "Epochs_Run": 20,
+  "Best_Epoch": 16,
+  "Parameters": 312653
+}

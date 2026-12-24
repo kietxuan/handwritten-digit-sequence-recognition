@@ -13,3 +13,5 @@ test.py
 *.ckpt
 .ipynb_checkpoints/
 .pytest_cache/
+
+.venv-tf210/
